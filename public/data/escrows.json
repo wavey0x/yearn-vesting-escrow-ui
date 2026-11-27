@@ -1,5 +1,5 @@
 {
-  "lastIndexed": "2026-11-17T01:42:33.215736+00:00",
+  "lastIndexed": "2026-11-27T23:13:20.133806+00:00",
   "chainId": 1,
   "escrows": [
     {
@@ -12988,28 +12988,44 @@
       "openClaim": true,
       "blockNumber": 26429963,
       "txHash": "6c8821796f7fe65acee2766f1d76e6ce0f802a5070d34700cef5003f2a4ab140"
+    },
+    {
+      "address": "0x49bEd69bDB16E9A9d904bF1439df5376f7308C6a",
+      "factory": "0xcf61782465Ff973638143d6492B51A85986aB347",
+      "version": "llamapay-v2",
+      "kind": "token",
+      "funder": "0x86eAD908FB5d6F900ff109C9e26f79300f99271A",
+      "token": "0x93ed3fbe21207ec2e8f2d3c3de6e058cb73bc04d",
+      "recipient": "0x971b5b6CA7c61E95eCAA3D189e3112c85bcC11E7",
+      "amount": "3000000000000000000000000",
+      "vestingStart": 1717221600,
+      "vestingDuration": 94608000,
+      "cliffLength": 31536000,
+      "openClaim": false,
+      "blockNumber": 26507984,
+      "txHash": "c82aeb4e43575a03f1868944d301a3bcaf881876b07fcefa28f0c5d09c627cc9"
     }
   ],
   "factories": {
     "0x200C92Dd85730872Ab6A1e7d5E40A067066257cF": {
       "deployBlock": 18291969,
-      "lastBlock": 26431548
+      "lastBlock": 26509759
     },
     "0xcf61782465Ff973638143d6492B51A85986aB347": {
       "deployBlock": 19739664,
-      "lastBlock": 26431548
+      "lastBlock": 26509759
     },
     "0xF124534bfa6Ac7b89483B401B4115Ec0d27cad6A": {
       "deployBlock": 11868366,
-      "lastBlock": 26431548
+      "lastBlock": 26509759
     },
     "0x98d3872b4025ABE58C4667216047Fe549378d90f": {
       "deployBlock": 13373452,
-      "lastBlock": 26431548
+      "lastBlock": 26509759
     },
     "0xFbd94e2D6942D5b4Ed0C5C9C43bded77a8f20215": {
       "deployBlock": 25602335,
-      "lastBlock": 26431548
+      "lastBlock": 26509759
     }
   }
 }
